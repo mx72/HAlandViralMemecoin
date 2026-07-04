@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>$STRIKE9 — La Leyenda Ficticia se Vuelve Viral</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,700;0,800;0,900;1,800;1,900&family=Inter:wght@400;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+                colors: {
+                    "primary-container": "#00205b",
+                    "on-tertiary-fixed": "#261900",
+                    "secondary-container": "#b1002a",
+                    "on-background": "#e1e3e4",
+                    "surface-container-lowest": "#0c0f10",
+                    "surface-dim": "#111415",
+                    "surface-variant": "#323536",
+                    "surface-container-highest": "#323536",
+                    "tertiary-container": "#322200",
+                    "surface-tint": "#b2c5ff",
+                    "surface-bright": "#373a3b",
+                    "tertiary-fixed-dim": "#e9c176",
+                    "on-error-container": "#ffdad6",
+                    "inverse-on-surface": "#2e3132",
+                    "error-container": "#93000a",
+                    "on-secondary": "#680015",
+                    "on-error": "#690005",
+                    "primary": "#b2c5ff",
+                    "secondary-fixed-dim": "#ffb3b3",
+                    "inverse-primary": "#455c99",
+                    "surface-container": "#1d2021",
+                    "surface-container-high": "#282a2b",
+                    "background": "#111415",
+                    "secondary": "#ffb3b3",
+                    "on-primary-container": "#738aca",
+                    "on-primary": "#122d67",
+                    "outline-variant": "#444650",
+                    "on-tertiary-container": "#a98742",
+                    "surface-container-low": "#191c1d",
+                    "surface": "#111415",
+                    "on-tertiary": "#412d00",
+                    "error": "#ffb4ab",
+                    "outline": "#8f909b",
+                    "inverse-surface": "#e1e3e4",
+                    "on-surface-variant": "#c5c6d1",
+                    "on-secondary-container": "#ffbdbc",
+                    "on-surface": "#e1e3e4",
+                    "tertiary": "#e9c176"
+                },
+                borderRadius: {
+                    DEFAULT: "0.25rem",
+                    md: "0.375rem",
+                    lg: "0.5rem",
+                    xl: "0.75rem",
+                    full: "9999px"
+                },
+                spacing: {
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "stack-lg": "32px",
+                    "gutter": "24px",
+                    "margin-x": "32px",
+                    "container-max": "1280px",
+                    "section-gap": "120px"
+                },
+                fontFamily: {
+                    "headline-md": ["Montserrat"],
+                    "display-lg": ["Montserrat"],
+                    "label-md": ["JetBrains Mono"],
+                    "display-lg-mobile": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "body-lg": ["Inter"],
+                    "stats-lg": ["Montserrat"],
+                    "body-md": ["Inter"]
+                },
+                fontSize: {
+                    "headline-md": ["32px", {lineHeight: "1.2", fontWeight: "800"}],
+                    "display-lg": ["72px", {lineHeight: "1.1", letterSpacing: "-0.04em", fontWeight: "900"}],
+                    "label-md": ["14px", {lineHeight: "1.0", letterSpacing: "0.05em", fontWeight: "500"}],
+                    "display-lg-mobile": ["40px", {lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "900"}],
+                    "headline-lg": ["48px", {lineHeight: "1.2", letterSpacing: "-0.02em", fontWeight: "800"}],
+                    "body-lg": ["18px", {lineHeight: "1.6", fontWeight: "400"}],
+                    "stats-lg": ["24px", {lineHeight: "1.0", fontWeight: "700"}],
+                    "body-md": ["16px", {lineHeight: "1.6", fontWeight: "400"}]
+                }
+            }
+        }
+    }
+</script>
+<style>
+    .glass-card {
+        background: rgba(0, 32, 91, 0.6);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .skew-hover:hover { transform: skewX(-8deg) scale(1.04); }
+    .momentum-gradient {
+        background: linear-gradient(135deg, rgba(178, 197, 255, 0.12) 0%, rgba(177, 0, 42, 0.12) 100%);
+    }
+    .pulse-red { animation: pulse-red 2s infinite; }
+    @keyframes pulse-red {
+        0% { box-shadow: 0 0 0 0 rgba(177, 0, 42, 0.4); }
+        70% { box-shadow: 0 0 0 10px rgba(177, 0, 42, 0); }
+        100% { box-shadow: 0 0 0 0 rgba(177, 0, 42, 0); }
+    }
+    .slash-divider {
+        clip-path: polygon(0 100%, 100% 0, 100% 100%);
+    }
+    .jersey-glow {
+        filter: drop-shadow(0 0 40px rgba(177, 0, 42, 0.35)) drop-shadow(0 0 70px rgba(178, 197, 255, 0.15));
+    }
+    ::selection { background: #b1002a; color: white; }
+    html { scroll-behavior: smooth; }
+</style>
+</head>
+<body class="bg-background text-on-background overflow-x-hidden">
+
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-primary-container/60 backdrop-blur-xl border-b border-white/10 shadow-2xl">
+  <div class="flex justify-between items-center px-margin-x py-stack-sm max-w-container-max mx-auto">
+    <div class="flex items-center gap-2">
+      <span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">sports_soccer</span>
+      <span class="font-headline-md text-headline-md font-black text-on-primary italic tracking-tighter uppercase">$STRIKE9</span>
+    </div>
+    <div class="hidden md:flex gap-stack-lg items-center">
+      <a class="text-secondary font-bold border-b-2 border-secondary font-label-md text-label-md py-1" href="#">HOME</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#viral">VIRAL</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#tokenomics">TOKENOMICS</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#community">COMMUNITY</a>
+    </div>
+    <a href="https://pump.fun/" target="_blank" rel="noopener" class="bg-secondary-container text-white px-stack-md py-2 font-label-md text-label-md uppercase font-bold hover:bg-secondary hover:text-on-secondary transition-all skew-hover">
+      Comprar Ahora
+    </a>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-24 pb-stack-lg overflow-hidden bg-gradient-to-b from-primary-container/40 via-background to-background">
+  <!-- Ambient diagonal lines -->
+  <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: repeating-linear-gradient(115deg, rgba(178,197,255,0.08) 0px, rgba(178,197,255,0.08) 1px, transparent 1px, transparent 80px);"></div>
+  <div class="absolute -top-40 -right-40 w-[500px] h-[500px] bg-secondary-container/30 rounded-full blur-[120px] pointer-events-none"></div>
+
+  <div class="max-w-container-max mx-auto px-margin-x relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+    <div class="lg:col-span-7 order-2 lg:order-1">
+      <div class="inline-flex items-center gap-2 bg-secondary-container/90 px-stack-md py-1 rounded-full mb-stack-md pulse-red">
+        <span class="w-2 h-2 bg-white rounded-full animate-pulse"></span>
+        <span class="font-label-md text-label-md uppercase text-white">En vivo · Temporada Ficticia 2026</span>
+      </div>
+      <h1 class="font-display-lg-mobile lg:font-display-lg text-display-lg-mobile lg:text-display-lg uppercase italic text-on-surface mb-stack-md">
+        EL <span class="text-primary">Nº9</span><br/>
+        QUE ROMPIÓ<br/>
+        <span class="text-secondary">LA RED</span>
+      </h1>
+      <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mb-stack-lg">
+        Un delantero de ficción, un club inventado, una comunidad muy real. <span class="text-primary font-bold">$STRIKE9</span> convierte cada gol imaginario de <span class="italic">Elite FC</span> en un token — historia y personajes creados exclusivamente para este proyecto.
+      </p>
+      <div class="flex flex-wrap gap-stack-md">
+        <a href="https://pump.fun/" target="_blank" rel="noopener" class="bg-secondary-container text-white px-stack-lg py-stack-sm font-headline-md text-lg uppercase italic font-black hover:bg-secondary hover:text-on-secondary transition-all skew-hover">
+          Comprar Ahora
+        </a>
+        <a href="#tokenomics" class="border-2 border-primary/50 glass-card px-stack-lg py-stack-sm font-label-md text-label-md uppercase font-bold text-on-surface hover:border-primary transition-all">
+          Ver Tokenomics
+        </a>
+      </div>
+    </div>
+
+    <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center">
+      <!-- Original jersey graphic, no real athlete -->
+      <svg viewBox="0 0 340 420" class="w-full max-w-sm jersey-glow" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="jerseyBlue" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#00205b"/>
+            <stop offset="100%" stop-color="#122d67"/>
+          </linearGradient>
+        </defs>
+        <path d="M170 10 L110 45 L60 30 L15 100 L55 135 L75 120 L75 400 L265 400 L265 120 L285 135 L325 100 L280 30 L230 45 Z" fill="url(#jerseyBlue)" stroke="#b1002a" stroke-width="6"/>
+        <path d="M110 45 L170 80 L230 45 L215 15 L170 40 L125 15 Z" fill="#b1002a"/>
+        <circle cx="170" cy="150" r="46" fill="#111415" opacity="0.25"/>
+        <text x="170" y="172" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="70" fill="#e1e3e4">9</text>
+        <text x="170" y="300" text-anchor="middle" font-family="Montserrat" font-weight="800" font-style="italic" font-size="28" fill="#e9c176" letter-spacing="2">ELITE FC</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- Viral Moment Section -->
+<section class="py-section-gap relative border-t border-white/5" id="viral">
+  <div class="max-w-container-max mx-auto px-margin-x">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+      <div class="glass-card p-stack-lg momentum-gradient relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-40 h-40 bg-primary/10 rounded-full blur-3xl"></div>
+        <span class="font-label-md text-label-md uppercase text-secondary">Clip de la comunidad</span>
+        <h3 class="font-headline-lg text-headline-lg uppercase italic mt-stack-sm mb-stack-md">"El gol que <span class="text-primary">nunca</span> existió"</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-stack-lg">
+          Elite FC y su Nº9 son un universo de ficción creado por esta comunidad — memes, animaciones y highlights imaginarios que alimentan el lore del token. Nada de esto representa a un jugador o club real.
+        </p>
+        <div class="flex gap-stack-lg">
+          <div>
+            <div class="font-stats-lg text-stats-lg text-primary">138K</div>
+            <div class="font-label-md text-label-md text-on-surface-variant uppercase">Vistas</div>
+          </div>
+          <div>
+            <div class="font-stats-lg text-stats-lg text-secondary">9.2K</div>
+            <div class="font-label-md text-label-md text-on-surface-variant uppercase">Compartidos</div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center lg:text-left">
+        <h2 class="font-headline-lg text-headline-lg uppercase mb-stack-sm">EL LORE <span class="text-primary">QUE LO CAMBIÓ TODO</span></h2>
+        <p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-md">
+          Cada capítulo de la historia de Elite FC se publica primero para los holders. Un mundo narrativo original construido junto a la comunidad, sin usar la imagen ni el nombre de futbolistas reales.
+        </p>
+        <div class="inline-flex items-center gap-stack-sm font-label-md text-label-md uppercase text-on-surface-variant border border-white/10 px-stack-md py-2 rounded-full">
+          <span class="material-symbols-outlined text-tertiary text-lg">auto_awesome</span>
+          100% personaje y club de ficción
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Tokenomics Section -->
+<section class="py-section-gap relative overflow-hidden border-t border-white/5" id="tokenomics">
+  <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[150px] pointer-events-none"></div>
+  <div class="max-w-container-max mx-auto px-margin-x relative z-10">
+    <div class="text-center mb-stack-lg">
+      <h2 class="font-display-lg-mobile md:font-headline-lg text-display-lg-mobile md:text-headline-lg uppercase mb-stack-sm italic">
+        POWERED BY <span class="text-primary">GOALS FICTICIOS</span>
+      </h2>
+      <div class="w-24 h-1 bg-secondary-container mx-auto"></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+      <div class="glass-card p-stack-lg flex flex-col items-center text-center hover:scale-105 transition-transform duration-300">
+        <span class="material-symbols-outlined text-primary text-5xl mb-stack-md">target</span>
+        <h3 class="font-headline-md text-headline-md uppercase mb-2">Meta de Comunidad</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">
+          Crecer con la misma intensidad que un delantero centro persigue el balón — sin promesas de rendimiento financiero.
+        </p>
+        <div class="mt-stack-lg text-secondary font-stats-lg text-stats-lg">0% TAX</div>
+      </div>
+      <div class="glass-card p-stack-lg flex flex-col items-center text-center border-t-4 border-secondary-container hover:scale-105 transition-transform duration-300">
+        <span class="material-symbols-outlined text-secondary-container text-5xl mb-stack-md">groups</span>
+        <h3 class="font-headline-md text-headline-md uppercase mb-2">Comunidad en Auge</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">
+          Miles de fans del universo Elite FC. Transparencia total y gobernanza comunitaria.
+        </p>
+        <div class="mt-stack-lg text-secondary font-stats-lg text-stats-lg">100% LP LOCKED</div>
+      </div>
+      <div class="glass-card p-stack-lg flex flex-col items-center text-center hover:scale-105 transition-transform duration-300">
+        <span class="material-symbols-outlined text-primary text-5xl mb-stack-md">rocket_launch</span>
+        <h3 class="font-headline-md text-headline-md uppercase mb-2">Roadmap Abierto</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">
+          Nuevos capítulos del lore, arte de la comunidad y utilidades futuras votadas por los holders.
+        </p>
+        <div class="mt-stack-lg text-secondary font-stats-lg text-stats-lg">MINT REVOKED</div>
+      </div>
+    </div>
+    <div class="mt-gutter grid grid-cols-1 lg:grid-cols-2 gap-gutter">
+      <div class="glass-card p-stack-lg flex justify-between items-center bg-gradient-to-r from-primary-container/40 to-transparent">
+        <div>
+          <div class="font-label-md text-label-md uppercase text-secondary">Supply Total</div>
+          <div class="font-display-lg-mobile text-display-lg-mobile tracking-tighter">999,999,999</div>
+        </div>
+        <span class="material-symbols-outlined text-on-primary-container opacity-20 text-8xl hidden sm:block">database</span>
+      </div>
+      <div class="glass-card p-stack-lg flex justify-between items-center bg-gradient-to-r from-secondary-container/20 to-transparent">
+        <div>
+          <div class="font-label-md text-label-md uppercase text-primary">Holders Globales</div>
+          <div class="font-display-lg-mobile text-display-lg-mobile tracking-tighter">14.5K+</div>
+        </div>
+        <span class="material-symbols-outlined text-on-secondary-container opacity-20 text-8xl hidden sm:block">public</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Community Section -->
+<section class="py-section-gap bg-surface-dim relative border-t border-white/5" id="community">
+  <div class="max-w-container-max mx-auto px-margin-x">
+    <div class="flex flex-col items-center text-center gap-stack-lg">
+      <div class="max-w-2xl">
+        <h2 class="font-headline-lg text-headline-lg uppercase mb-stack-sm">Únete a la <span class="text-secondary pulse-red inline-block px-4 rounded">Fiebre</span></h2>
+        <p class="font-body-lg text-body-lg text-on-surface-variant">
+          No somos solo un token, somos un universo narrativo hecho por fans. Conéctate con la comunidad de Elite FC.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-stack-md w-full max-w-xl">
+        <a class="flex items-center justify-center gap-stack-sm p-stack-lg glass-card hover:bg-primary/20 transition-all group" href="#">
+          <span class="material-symbols-outlined text-3xl group-hover:scale-125 transition-transform">send</span>
+          <span class="font-stats-lg text-stats-lg uppercase italic tracking-tighter">TELEGRAM</span>
+        </a>
+        <a class="flex items-center justify-center gap-stack-sm p-stack-lg glass-card hover:bg-secondary-container/20 transition-all group" href="#">
+          <span class="material-symbols-outlined text-3xl group-hover:scale-125 transition-transform">grid_view</span>
+          <span class="font-stats-lg text-stats-lg uppercase italic tracking-tighter">TWITTER / X</span>
+        </a>
+      </div>
+      <div class="w-full glass-card p-stack-md flex flex-col md:flex-row items-center gap-stack-md">
+        <span class="font-label-md text-label-md text-secondary whitespace-nowrap">CONTRACT ADDRESS:</span>
+        <code class="font-label-md text-label-md bg-background px-4 py-2 w-full text-left truncate border border-white/10" id="contract-addr">PENDIENTE_DE_DESPLIEGUE_EN_PUMPFUN</code>
+        <button onclick="navigator.clipboard.writeText(document.getElementById('contract-addr').innerText)" class="bg-primary text-on-primary px-4 py-2 font-black italic text-xs whitespace-nowrap hover:bg-white transition-colors">COPY ADDR</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-surface-container-lowest py-section-gap px-margin-x w-full border-t border-white/5 flex flex-col items-center gap-stack-lg relative overflow-hidden">
+  <div class="flex flex-col items-center gap-4">
+    <div class="flex items-center gap-2">
+      <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">sports_soccer</span>
+      <span class="font-headline-lg text-headline-lg font-black text-primary italic">$STRIKE9</span>
+    </div>
+    <p class="font-label-md text-label-md text-on-surface-variant max-w-md text-center opacity-60">
+      Proyecto de entretenimiento y ficción. Elite FC y su Nº9 son personajes inventados, sin relación con futbolistas, clubes o marcas reales.
+    </p>
+  </div>
+  <div class="flex flex-wrap justify-center gap-stack-lg">
+    <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Twitter</a>
+    <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Telegram</a>
+    <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">DexScreener</a>
+    <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="https://pump.fun/" target="_blank" rel="noopener">Contract</a>
+  </div>
+  <div class="text-center font-label-md text-label-md text-on-surface-variant/40 mt-stack-md">
+    © 2026 $STRIKE9. PROYECTO DE FICCIÓN. ALTO RIESGO — NO ES ASESORÍA FINANCIERA.
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
